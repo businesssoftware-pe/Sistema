@@ -193,6 +193,29 @@ section{padding:70px 0}
 .plan-note{position:absolute;bottom:100%;left:50%;margin-bottom:-6px;font-family:var(--hand);font-weight:700;font-size:28px;color:var(--hl);display:flex;align-items:flex-start;gap:4px;white-space:nowrap;transform:translateX(-72%);pointer-events:none}
 .plan-note span{transform:rotate(-4deg);margin-top:2px}
 .plan-note .narr{width:46px;height:62px;color:var(--hl)}
+.cost{display:grid;gap:8px;margin-top:16px}
+.cost div{background:var(--gray);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.45;color:#4a5462}
+.cost b{display:block;color:var(--ink);font-size:14px;margin-bottom:2px}
+.inst{font-size:15px;color:#4a5462;margin-top:4px} .inst b{color:var(--ink)}
+.fine{font-size:12.5px;line-height:1.45;color:var(--mut);margin:-12px 0 18px}
+.plan.sel .cost div{background:#fff}
+.plan li a{display:flex;gap:10px;color:inherit;text-decoration:none;border-radius:6px}
+.plan li a span{border-bottom:1px dashed transparent}
+.plan li a:hover span,.plan li a:focus-visible span{color:var(--pri);border-bottom-color:currentColor}
+.plan li a:after{content:"›";margin-left:auto;color:var(--mut);font-weight:700;opacity:.55}
+.plan li a:hover:after{opacity:1;color:var(--pri)}
+.inst a{color:var(--pri-d);font-weight:600}
+.more{display:block;font-size:15px;font-weight:600;color:var(--pri-d);text-decoration:none;margin:auto 0 14px} .more:hover{text-decoration:underline}
+.plan .more+.btn{margin-top:0} .plan ul{margin-bottom:22px}
+/* aliado */
+.ally{display:grid;grid-template-columns:1fr 1.05fr 1.05fr;gap:28px;align-items:end}
+.ally-t h2{margin-bottom:18px} .ally-t p{font-size:18px;color:#3d4757;margin:0}
+.acard{position:relative;display:flex;flex-direction:column}
+.acard .ill{width:100%;height:auto;margin-bottom:-34px;position:relative;z-index:1}
+.acard-b{position:relative;background:#fff;border-radius:16px;padding:46px 26px 30px;box-shadow:0 20px 44px -26px rgba(28,36,51,.38),0 0 0 1px rgba(28,36,51,.05);min-height:190px}
+.acard-b h3{font-size:21px;margin:0 0 8px} .acard-b p{margin:0;font-size:15.5px;color:#4a5462;max-width:78%}
+.go{position:absolute;right:-10px;bottom:-10px;width:66px;height:66px;border-radius:50%;background:#1c2433;display:grid;place-items:center;box-shadow:0 0 0 10px #eef0f3;transition:transform .2s,background .2s}
+.go:hover{transform:translateX(3px);background:var(--pri)} .go svg{width:28px;height:28px}
 /* faq */
 .faq{max-width:840px;margin:40px auto 0}
 details{border-bottom:1px solid var(--line);padding:4px 0}
@@ -213,7 +236,8 @@ footer{background:#1f2530;color:#c3c9d2;padding:46px 0 34px;font-size:15px}
 .ft nav{display:flex;flex-direction:column;gap:8px}
 .ft a{color:#c3c9d2;text-decoration:none} .ft a:hover{color:#fff}
 .ft h4{color:#fff;margin:0 0 10px;font-size:15px}
-.sign{border-top:1px solid #333b48;margin-top:34px;padding-top:20px;color:#8f98a5;font-size:14px;text-align:center}
+.sign{border-top:1px solid #333b48;margin-top:34px;padding-top:22px;text-align:center}
+.sig{display:inline-block;background:#1e293b;color:#dbe3ee;border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:10px 24px;font-size:16px;letter-spacing:.01em} .sig b{color:#fff;font-weight:700} .sig{white-space:nowrap} @media(max-width:420px){.sig{font-size:14px;padding:9px 16px}}
 .wa-fab{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.2);z-index:40}
 .wa-fab svg{width:30px;height:30px}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
@@ -226,6 +250,7 @@ footer{background:#1f2530;color:#c3c9d2;padding:46px 0 34px;font-size:15px}
  .panel{grid-template-columns:1fr;gap:28px} .dash{transform:rotate(90deg);margin:0 auto;width:80px}
  .plans{grid-template-columns:1fr;max-width:520px;margin-left:auto;margin-right:auto}
  .plan.top{margin-top:56px}
+ .ally{grid-template-columns:1fr 1fr} .ally-t{grid-column:1/-1}
  .app-body{grid-template-columns:1fr} .app-side,.app-nav{display:none}
  .kpis{grid-template-columns:repeat(3,1fr)}
  .spark{width:70px;left:-10px;top:-60px} .spark.r{display:none}
@@ -239,6 +264,7 @@ footer{background:#1f2530;color:#c3c9d2;padding:46px 0 34px;font-size:15px}
  .app{font-size:12px} .wk{display:none}
  .play{width:76px;height:76px;margin:-38px 0 0 -38px}
  .mods{grid-template-columns:1fr}
+ .ally{grid-template-columns:1fr;gap:34px} .go{right:14px;bottom:14px;width:56px;height:56px;box-shadow:0 0 0 6px #eef0f3} .acard-b p{max-width:80%} .ally-t p{font-size:17px}
  .shot-zone:before{top:90px}
  section{padding:54px 0} .feat p{font-size:17px}
  .phone{width:250px} .f-ill{min-height:340px} .f-ill:before{width:280px;height:280px}
@@ -301,7 +327,7 @@ footer{background:#1f2530;color:#c3c9d2;padding:46px 0 34px;font-size:15px}
  </div>
 </div>
    <button class="play" type="button" aria-label="Reproducir el video demo de 35 segundos"><svg viewBox="0 0 40 40"><path d="M8 5 L34 20 L8 35 Z" fill="var(--m3)" stroke="#1c2433" stroke-width="3" stroke-linejoin="round"/></svg></button>
-   <div class="vid-wrap"><video src="https://randhuruiz14.github.io/Business-Software-/business-software-demo.mp4?v=3" controls playsinline preload="none" aria-label="Video demo de Business Software"></video></div>
+   <div class="vid-wrap"><video src="https://randhuruiz14.github.io/Business-Software-/business-software-demo.mp4?v=3 controls playsinline preload="none" aria-label="Video demo de Business Software"></video></div>
   </div>
   <div class="vid-cap"><svg class="plus" viewBox="0 0 50 50" aria-hidden="true"><g stroke="#aab1ba" stroke-width="4" stroke-linecap="round"><path d="M25 5 C 24 20, 26 32, 24 46"/><path d="M4 26 C 18 24, 32 25, 46 24"/></g></svg>
    <h2 class="hand">Míralo en 35 segundos</h2>
@@ -356,6 +382,85 @@ footer{background:#1f2530;color:#c3c9d2;padding:46px 0 34px;font-size:15px}
  <div class="mods"><article class="mod"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(4 4)" fill="var(--ic1)" stroke="none"><path d="M10 22 L30 12 L50 22 V44 L30 54 L10 44 Z"/></g><g fill="none" stroke="#1c2433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 20 L30 10 L50 20 V42 L30 52 L10 42 Z"/><path d="M10 20 L30 30 L50 20 M30 30 V52"/><path d="M20 15 L40 25"/></g></svg><h3>Inventario y vida útil</h3><p>Stock por producto, lotes, fechas de vencimiento y alertas de stock mínimo.</p></article><article class="mod"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(4 4)" fill="var(--ic2)" stroke="none"><path d="M14 18 H52 L46 38 H20 Z"/></g><g fill="none" stroke="#1c2433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10 H13 L20 38 H46 L52 18 H15"/><circle cx="23" cy="47" r="4"/><circle cx="43" cy="47" r="4"/></g></svg><h3>Cesta de ventas</h3><p>Vende con pistola lectora o la cámara del celular. Descuenta stock por lote.</p></article><article class="mod"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(4 4)" fill="var(--ic4)" stroke="none"><rect x="8" y="18" width="46" height="28" rx="5"/></g><g fill="none" stroke="#1c2433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="16" width="46" height="28" rx="5"/><circle cx="29" cy="30" r="7"/><path d="M12 22 h4 M42 38 h4"/></g></svg><h3>Caja y arqueo</h3><p>Efectivo, Yape, Plin, tarjeta, transferencia y crédito, con cierre del día.</p></article><article class="mod"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(4 4)" fill="var(--ic3)" stroke="none"><path d="M16 10 H40 L50 20 V54 H16 Z"/></g><g fill="none" stroke="#1c2433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8 H38 L48 18 V52 H14 Z"/><path d="M38 8 V18 H48"/><path d="M21 28 H40 M21 35 H40 M21 42 H32"/></g></svg><h3>Notas de venta</h3><p>Incluidas. Boletas y facturas requieren tu cuenta asociada a SUNAT.</p></article><article class="mod"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(4 4)" fill="var(--ic1)" stroke="none"><rect x="18" y="8" width="28" height="48" rx="6"/></g><g fill="none" stroke="#1c2433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="6" width="28" height="48" rx="6"/><path d="M24 20 V34 M28 20 V34 M33 20 V34 M37 20 V34"/><path d="M27 47 H33"/></g></svg><h3>Conteos con el celular</h3><p>Tu equipo cuenta escaneando códigos desde una app en el celular, con reconteo.</p></article><article class="mod"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(4 4)" fill="var(--ic2)" stroke="none"><circle cx="26" cy="22" r="9"/><path d="M10 50 C 12 36, 40 36, 42 50 Z"/></g><g fill="none" stroke="#1c2433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="20" r="8"/><path d="M8 48 C 10 34, 38 34, 40 48"/><circle cx="42" cy="22" r="6"/><path d="M44 34 C 50 35, 54 40, 55 46"/></g></svg><h3>Usuarios y roles</h3><p>Cada persona entra con su clave y solo ve lo que le corresponde.</p></article><article class="mod"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(4 4)" fill="var(--ic4)" stroke="none"><rect x="10" y="10" width="44" height="44" rx="6"/></g><g fill="none" stroke="#1c2433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="44" height="44" rx="6"/><path d="M8 22 H52 M8 36 H52 M24 8 V52"/><path d="M34 26 L44 34 M44 26 L34 34"/></g></svg><h3>Importa y exporta Excel</h3><p>Carga tus productos desde cualquier Excel y descarga tus reportes.</p></article><article class="mod"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(4 4)" fill="var(--ic3)" stroke="none"><path d="M32 8 L52 16 V30 C52 44 42 52 32 56 C 22 52 12 44 12 30 V16 Z"/></g><g fill="none" stroke="#1c2433" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M30 6 L50 14 V28 C50 42 40 50 30 54 C 20 50 10 42 10 28 V14 Z"/><path d="M21 30 L28 37 L40 24"/></g></svg><h3>Respaldo diario</h3><p>Una copia de tus datos cada día, para que nunca pierdas tu información.</p></article></div>
 </div></section>
 
+<section id="aliado"><div class="wrap ally">
+ <div class="ally-t rv"><span class="kicker">Más que un sistema</span><h2 class="hand">Tu <span class="mk"><svg class="mk-u" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9 C 45 4, 120 3, 197 7" stroke="var(--m1)" stroke-width="7" fill="none" stroke-linecap="round"/></svg><span class="mk-t">aliado</span></span> en el negocio</h2>
+  <p>En Business Software armo sistemas de inventario, ventas y caja a la medida de tu negocio, y te acompaño con consultoría en inventarios, logística y ofimática. La meta es simple: que sepas cuánto tienes, cuánto vendes y dónde se te va la plata.</p></div>
+ <div class="acard rv"><svg class="ill" viewBox="0 0 340 230" aria-hidden="true">
+ <path d="M30 200 C 10 150, 40 70, 110 60 C 160 52, 170 18, 230 22 C 300 26, 330 90, 318 150 C 308 196, 260 210, 200 206 Z" fill="var(--soft)"/>
+ <circle cx="62" cy="78" r="26" fill="var(--m2)" opacity=".85"/>
+ <path d="M18 206 C 26 160, 60 150, 70 120 C 78 150, 92 170, 84 206 Z" fill="var(--m3)" opacity=".9"/>
+ <g><rect x="206" y="40" width="112" height="84" rx="10" fill="#fff" stroke="#1c2433" stroke-width="2.5"/>
+  <rect x="220" y="92" width="12" height="20" rx="2" fill="var(--ic1)"/><rect x="238" y="80" width="12" height="32" rx="2" fill="var(--m1)"/>
+  <rect x="256" y="70" width="12" height="42" rx="2" fill="var(--pri)"/><rect x="274" y="60" width="12" height="52" rx="2" fill="var(--m2)"/>
+  <path d="M218 74 L 244 64 L 262 56 L 300 48" stroke="var(--m3)" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="300" cy="48" r="4" fill="var(--m3)"/><rect x="220" y="50" width="40" height="5" rx="2.5" fill="#dfe3e8"/></g>
+ <rect x="20" y="196" width="300" height="6" rx="3" fill="#1c2433"/>
+ <!-- persona sentada con laptop -->
+ <path d="M66 128 C 50 140, 46 176, 52 196 L 118 196 C 122 170, 116 140, 100 128 Z" fill="var(--m1)"/>
+ <path d="M70 92 C 56 92, 50 112, 54 132 C 60 138, 70 126, 72 116 Z" fill="#2b1d16"/>
+ <circle cx="84" cy="106" r="15" fill="#8d5a3b"/>
+ <path d="M68 104 C 66 86, 98 82, 100 100 C 92 96, 80 96, 68 104 Z" fill="#2b1d16"/>
+ <rect x="78" y="118" width="12" height="12" rx="4" fill="#8d5a3b"/>
+ <path d="M96 150 C 108 160, 122 168, 134 168" stroke="#8d5a3b" stroke-width="9" fill="none" stroke-linecap="round"/>
+ <path d="M116 196 L 132 160 L 178 160 L 166 196 Z" fill="#c9c4f2" stroke="#1c2433" stroke-width="2.5" stroke-linejoin="round"/>
+ <circle cx="149" cy="178" r="3" fill="#fff"/>
+ <!-- persona de pie señalando el tablero -->
+ <rect x="174" y="150" width="11" height="46" rx="4" fill="#1c2433"/><rect x="189" y="150" width="11" height="46" rx="4" fill="#1c2433"/>
+ <path d="M170 196 h18 v-5 h-14 z" fill="#3b4656"/><path d="M186 196 h18 v-5 h-14 z" fill="#3b4656"/>
+ <path d="M168 98 C 166 84, 206 84, 206 98 L 204 154 L 170 154 Z" fill="var(--pri)"/>
+ <path d="M200 100 C 210 92, 216 78, 222 66" stroke="var(--pri)" stroke-width="12" fill="none" stroke-linecap="round"/>
+ <path d="M222 66 L 228 54" stroke="#f1c27d" stroke-width="7" fill="none" stroke-linecap="round"/>
+ <path d="M172 104 C 162 118, 162 132, 172 140" stroke="var(--pri)" stroke-width="11" fill="none" stroke-linecap="round"/>
+ <circle cx="174" cy="142" r="5.5" fill="#f1c27d"/>
+ <rect x="181" y="76" width="12" height="12" rx="4" fill="#f1c27d"/>
+ <circle cx="187" cy="64" r="15" fill="#f1c27d"/>
+ <path d="M172 62 C 170 42, 206 42, 204 60 C 196 52, 182 54, 172 62 Z" fill="#3a2a1e"/>
+ <path d="M181 70 q6 5 12 0" stroke="#1c2433" stroke-width="2" fill="none" stroke-linecap="round"/>
+ <!-- planta -->
+ <path d="M282 196 l4 -24 h22 l4 24 z" fill="var(--pri)"/>
+ <path d="M297 172 C 288 154, 280 150, 274 140 M297 172 C 300 150, 308 142, 314 132 M297 172 C 296 156, 296 148, 296 136" stroke="var(--m2d)" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg><div class="acard-b"><h3>Soluciones</h3><p>Sistemas de inventario, ventas y caja que funcionan en tu PC y en tu celular, listos con tus productos.</p><a class="go" href="#modulos" aria-label="Ver los módulos"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M5 14h17M15 7l7 7-7 7" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div>
+ <div class="acard rv"><svg class="ill" viewBox="0 0 340 230" aria-hidden="true">
+ <path d="M40 206 C 14 160, 30 80, 96 54 C 150 32, 214 30, 262 52 C 318 78, 334 150, 306 200 Z" fill="var(--soft)"/>
+ <!-- estante con cajas -->
+ <g stroke="#1c2433" stroke-width="2.5" fill="none"><rect x="36" y="48" width="96" height="148" rx="6" fill="#fff"/><path d="M36 96 h96 M36 146 h96"/></g>
+ <rect x="46" y="62" width="30" height="34" rx="3" fill="var(--m1)"/><rect x="82" y="72" width="40" height="24" rx="3" fill="var(--pri)"/>
+ <rect x="46" y="114" width="44" height="32" rx="3" fill="var(--m2)"/><rect x="96" y="120" width="26" height="26" rx="3" fill="var(--m3)"/>
+ <rect x="46" y="164" width="32" height="32" rx="3" fill="var(--ic1)"/><rect x="84" y="170" width="38" height="26" rx="3" fill="var(--m1)"/>
+ <path d="M56 76 h10 M92 82 h20 M58 128 h20" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+ <rect x="20" y="196" width="300" height="6" rx="3" fill="#1c2433"/>
+ <!-- persona de pie con audífonos y tablilla -->
+ <rect x="142" y="140" width="11" height="56" rx="4" fill="#1c2433"/><rect x="157" y="140" width="11" height="56" rx="4" fill="#1c2433"/>
+ <path d="M138 196 h18 v-5 h-14 z" fill="#3b4656"/><path d="M154 196 h18 v-5 h-14 z" fill="#3b4656"/>
+ <path d="M138 92 C 136 78, 174 78, 172 92 L 172 146 L 138 146 Z" fill="var(--m1)"/>
+ <path d="M140 98 C 128 110, 126 124, 136 132" stroke="var(--m1)" stroke-width="11" fill="none" stroke-linecap="round"/>
+ <path d="M170 98 C 180 108, 182 118, 178 128" stroke="var(--m1)" stroke-width="11" fill="none" stroke-linecap="round"/>
+ <rect x="168" y="112" width="24" height="30" rx="3" fill="#fff" stroke="#1c2433" stroke-width="2.5"/>
+ <path d="M173 122 h14 M173 128 h14 M173 134 h9" stroke="var(--pri)" stroke-width="2.4" stroke-linecap="round"/>
+ <circle cx="138" cy="134" r="5.5" fill="#c68642"/><circle cx="176" cy="130" r="5.5" fill="#c68642"/>
+ <rect x="149" y="70" width="12" height="12" rx="4" fill="#c68642"/>
+ <circle cx="155" cy="58" r="15" fill="#c68642"/>
+ <path d="M140 56 C 140 36, 172 38, 170 54 C 162 48, 150 48, 140 56 Z" fill="#1d1510"/>
+ <path d="M139 58 C 136 40, 174 40, 171 58" stroke="#1c2433" stroke-width="3" fill="none"/>
+ <rect x="134" y="54" width="7" height="12" rx="3" fill="var(--pri)"/><path d="M138 66 q4 10 14 10" stroke="#1c2433" stroke-width="2" fill="none"/>
+ <path d="M149 64 q6 5 12 0" stroke="#1c2433" stroke-width="2" fill="none" stroke-linecap="round"/>
+ <!-- escritorio y persona sentada -->
+ <rect x="214" y="132" width="110" height="7" rx="3" fill="#1c2433"/><rect x="314" y="139" width="6" height="57" fill="#1c2433"/>
+ <rect x="246" y="78" width="72" height="48" rx="6" fill="#fff" stroke="#1c2433" stroke-width="2.5"/><rect x="276" y="126" width="10" height="7" fill="#1c2433"/>
+ <rect x="254" y="88" width="20" height="6" rx="2" fill="var(--pri)"/><rect x="254" y="99" width="34" height="6" rx="2" fill="var(--m2)"/><rect x="254" y="110" width="48" height="6" rx="2" fill="var(--m1)"/>
+ <path d="M296 88 l4 4 l8 -9" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+ <path d="M206 196 L 212 160 M 238 196 L 232 160" stroke="#3b4656" stroke-width="4" stroke-linecap="round"/>
+ <rect x="196" y="100" width="14" height="62" rx="6" fill="#3b4656"/>
+ <path d="M206 150 h34 l4 46" stroke="#1c2433" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M206 112 C 204 98, 236 98, 236 112 L 236 156 L 206 156 Z" fill="var(--ic4)"/>
+ <path d="M232 116 C 244 124, 252 128, 262 128" stroke="var(--ic4)" stroke-width="10" fill="none" stroke-linecap="round"/>
+ <circle cx="264" cy="128" r="5" fill="#e0ac69"/>
+ <rect x="215" y="88" width="11" height="12" rx="4" fill="#e0ac69"/>
+ <circle cx="222" cy="78" r="14" fill="#e0ac69"/>
+ <path d="M208 76 C 206 58, 238 58, 236 72 C 230 70, 226 64, 222 66 C 216 70, 212 72, 208 76 Z" fill="#4a3424"/>
+ <circle cx="230" cy="78" r="4.5" fill="none" stroke="#1c2433" stroke-width="2"/>
+</svg><div class="acard-b"><h3>Servicios</h3><p>Consultoría de inventario, logística y ofimática: conteos, diagnóstico de diferencias, Excel y capacitación a tu equipo.</p><a class="go" href="https://wa.me/51922705705" target="_blank" rel="noopener" aria-label="Consultar servicios por WhatsApp"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M5 14h17M15 7l7 7-7 7" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div>
+</div></section>
 <section id="pasos"><div class="wrap">
  <h2 class="hand rv">Empieza en <span class="mk"><svg class="mk-u" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9 C 45 4, 120 3, 197 7" stroke="var(--m3)" stroke-width="7" fill="none" stroke-linecap="round"/></svg><span class="mk-t">3 pasos</span></span></h2>
  <p class="sub rv" style="margin-left:0"><strong style="color:var(--ink)">Sin instalar nada:</strong> te dejo el sistema listo con tus productos.</p>
@@ -370,20 +475,24 @@ footer{background:#1f2530;color:#c3c9d2;padding:46px 0 34px;font-size:15px}
 
 <section id="planes" style="background:linear-gradient(#fff,var(--gray) 40%,#fff)"><div class="wrap center">
  <h2 class="hand rv"><span class="mk"><svg class="mk-u" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9 C 45 4, 120 3, 197 7" stroke="var(--m2)" stroke-width="7" fill="none" stroke-linecap="round"/></svg><span class="mk-t">Planes</span></span></h2>
- <p class="sub rv">Sin contratos largos. Elige el plan que va con tu negocio.</p>
+ <p class="sub rv">Un solo pago de instalación y una mensualidad baja. Sin contratos largos.</p>
  <div class="plans" style="text-align:left">
-  <div class="plan rv" tabindex="0"><h3>Emprendedor</h3><div class="price">S/ 300 <small>/mes</small></div>
+  <div class="plan rv" tabindex="0"><h3>Emprendedor</h3><span class="tg">Para empezar</span><div class="price">S/ 79 <small>/mes</small></div>
+   <div class="inst">+ <b>S/ 350</b> de instalación, un solo pago</div>
    <div class="deliv"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 6v4.5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Entrega en 3 días hábiles</div>
-   <ul><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Inventario y vida útil</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Cesta de venta con nota de venta</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Caja y arqueo</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>2 usuarios</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Diseño único para tu negocio</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Porcentaje de exactitud del inventario</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Productos con más diferencia</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Dinero en riesgo por diferencias y vencimientos</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Asesoría constante</li></ul>
+   <ul><li><a href="plan-emprendedor.html#inventario"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inventario y vida útil</span></a></li><li><a href="plan-emprendedor.html#cesta"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Cesta de venta con nota de venta</span></a></li><li><a href="plan-emprendedor.html#caja"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Caja y arqueo</span></a></li><li><a href="plan-emprendedor.html#usuarios"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>2 usuarios</span></a></li><li><a href="plan-emprendedor.html#diseno"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Diseño único para tu negocio</span></a></li><li><a href="plan-emprendedor.html#exactitud"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Porcentaje de exactitud del inventario</span></a></li><li><a href="plan-emprendedor.html#diferencias"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Productos con más diferencia</span></a></li><li><a href="plan-emprendedor.html#riesgo"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Dinero en riesgo por diferencias y vencimientos</span></a></li><li><a href="plan-emprendedor.html#web"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Funciona en PC y celular desde el navegador</span></a></li></ul>
+   <a class="more" href="plan-emprendedor.html">Ver todo el detalle del plan →</a>
    <a class="btn btn-g" href="https://wa.me/51922705705" target="_blank" rel="noopener">Consultar</a></div>
-  <div class="plan top sel rv" tabindex="0"><div class="plan-note"><span>El más pedido</span><svg class="narr" viewBox="0 0 46 62" aria-hidden="true"><g stroke="currentColor" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 C 22 4, 36 16, 30 54"/><path d="M21 44 L30 56 L39 45"/></g></svg></div><h3>Negocio</h3><span class="tg">El más pedido</span><div class="price">S/ 600 <small>por 2 meses</small></div>
-   <div class="plus-l">+ S/ 120: página diseñada a tu gusto y capacitación constante a tu personal</div>
+  <div class="plan top sel rv" tabindex="0"><div class="plan-note"><span>El más pedido</span><svg class="narr" viewBox="0 0 46 62" aria-hidden="true"><g stroke="currentColor" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 C 22 4, 36 16, 30 54"/><path d="M21 44 L30 56 L39 45"/></g></svg></div><h3>Negocio</h3><span class="tg">El más pedido</span><div class="price">S/ 140 <small>/mes</small></div>
+   <div class="inst">+ <b>S/ 600</b> de instalación, un solo pago</div>
    <div class="deliv"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 6v4.5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Entrega en 1 semana</div>
-   <ul><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Todo lo de Emprendedor</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Notas de venta incluidas</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>App de celular para conteos con escáner</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>5 usuarios con su rol y permisos</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Respaldo diario</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Clasificación ABC de tus productos (análisis)</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Asesoría constante</li></ul>
+   <ul><li><a href="plan-emprendedor.html"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Todo lo de Emprendedor</span></a></li><li><a href="plan-negocio.html#notas"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Notas de venta incluidas</span></a></li><li><a href="plan-negocio.html#app"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>App de celular para conteos con escáner</span></a></li><li><a href="plan-negocio.html#usuarios"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>5 usuarios con su rol y permisos</span></a></li><li><a href="plan-negocio.html#respaldo"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Respaldo diario</span></a></li><li><a href="plan-negocio.html#abc"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Clasificación ABC de tus productos (análisis)</span></a></li></ul>
+   <a class="more" href="plan-negocio.html">Ver todo el detalle del plan →</a>
    <a class="btn btn-p" href="https://wa.me/51922705705" target="_blank" rel="noopener">Quiero este plan</a></div>
-  <div class="plan rv" tabindex="0"><h3>A medida</h3><span class="tg">Hecho para tu rubro</span><div class="price">Cotización</div>
-   <div class="plus-l">Plus: tu sistema con tu logo, tus colores y el nombre de tu empresa</div>
-   <ul><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Módulos para tu rubro: restobar, postrería, logística o almacén</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Reportes y paneles a tu medida</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Conexión con tu app de celular y avisos por WhatsApp</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Usuarios según el tamaño de tu equipo</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Capacitación a tu equipo</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Asesoría constante</li></ul>
+  <div class="plan rv" tabindex="0"><h3>A medida</h3><span class="tg">Hecho para tu rubro</span><div class="price"><small>desde</small> S/ 199 <small>/mes</small></div>
+   <div class="inst">+ <b>desde S/ 1,200</b> de instalación, un solo pago</div>
+   <ul><li><a href="plan-a-medida.html#modulos"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Módulos para tu rubro: restobar, postrería, logística o almacén</span></a></li><li><a href="plan-a-medida.html#reportes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Reportes y paneles a tu medida</span></a></li><li><a href="plan-a-medida.html#whatsapp"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Conexión con tu app de celular y avisos por WhatsApp</span></a></li><li><a href="plan-a-medida.html#usuarios"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Usuarios según el tamaño de tu equipo</span></a></li><li><a href="plan-a-medida.html#marca"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 L8.5 15 L16 5.5" stroke="var(--m2d)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tu sistema con tu logo, tus colores y el nombre de tu empresa</span></a></li></ul>
+   <a class="more" href="plan-a-medida.html">Ver todo el detalle del plan →</a>
    <a class="btn btn-g" href="https://wa.me/51922705705" target="_blank" rel="noopener">Conversemos</a></div>
  </div>
 </div></section>
@@ -408,7 +517,7 @@ footer{background:#1f2530;color:#c3c9d2;padding:46px 0 34px;font-size:15px}
   <div><h4>Secciones</h4><nav><a href="#video">Video</a><a href="#modulos">Módulos</a><a href="#pasos">Cómo funciona</a><a href="#planes">Planes</a><a href="#preguntas">Preguntas</a></nav></div>
   <div><h4>Contacto</h4><nav><a href="https://wa.me/51922705705" target="_blank" rel="noopener">WhatsApp 922 705 705</a></nav></div>
  </div>
- <div class="sign">Business Software : Randhu Ruiz 👾</div>
+ <div class="sign"><span class="sig">Business Software · <b>Randhu Ruiz</b> 👾</span></div>
 </div></footer>
 <a class="wa-fab" href="https://wa.me/51922705705" target="_blank" rel="noopener" aria-label="Escríbeme por WhatsApp"><svg viewBox="0 0 32 32"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.4 2.4 3.6 5.8 5.1c2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5-.3-.2-.6-.3z"/></svg></a>
 <script>
